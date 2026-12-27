@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi, I'm Suad Rajab. 👋
 
-<!--
-**suadrajab10/suadrajab10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Engineering Student | 🚀 Full-Stack Desktop & C#/.NET Developer | 🧠 Algorithms & Math Enthusiast
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
+
+
+👨‍💻 About Me
+
+I'm a Software Engineering student passionate about building efficient, practical software solutions and solving complex algorithmic problems.
+• 🔭 Currently working on: Building full-stack desktop applications using C#, .NET, WinForms, ADO.NET, and SQL Server.
+• ⚡ Core Strengths: Solid foundation in C/C++, data structures, algorithmic optimization, and mathematical problem-solving.
+• 🌱 Currently learning: Software architecture, clean code principles, and performance optimization in .NET.
+• 🤝 Open to: Collaborating on open-source projects and challenging software development opportunities.
+
+📫 Connect with me
+
+[![LinkedIn](https://shields.io)](https://linkedin.com)
